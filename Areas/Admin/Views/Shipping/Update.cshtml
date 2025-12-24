@@ -1,0 +1,31 @@
+﻿@model Shipping
+
+<h2>Update Shipping</h2>
+
+<form method="post" asp-controller="Shipping" asp-action="Update">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label asp-for="Name">Name</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Description">Description</label>
+        <input asp-for="Description" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ImageUrl">Image</label>
+        <input asp-for="ImageUrl" class="form-control" />
+        @if (!string.IsNullOrEmpty(Model.ImageUrl))
+        {
+            <div style="margin-top: 10px;">
+                <img src="@Model.ImageUrl" alt="Current Image" style="max-width: 150px; height: auto;" />
+            </div>
+        }
+    </div>
+
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a asp-controller="Shipping" asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

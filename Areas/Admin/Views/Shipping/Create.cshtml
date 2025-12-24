@@ -1,0 +1,24 @@
+﻿@model Shipping
+
+<form method="post" asp-controller="Shipping" asp-action="Create">
+    <div class="form-group">
+
+        <div class="form-group">
+            <label asp-for="Name">Name</label>
+            <input asp-for="Name" class="form-control" />
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Description">Description</label>
+            <input asp-for="Description" class="form-control" />
+        </div>
+
+        <div class="form-group">
+            <label asp-for="ImageUrl">Image</label>
+            <input asp-for="ImageUrl" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+
+    </div>
+</form>
